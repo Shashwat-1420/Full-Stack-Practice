@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Working of HTML Lists</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 30px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 5px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 25px;
+        }
+        .box {
+            background: #ffffff;
+            padding: 15px 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        dt {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-top: 10px;
+        }
+        dd {
+            margin-left: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Understanding HTML Lists</h1>
+    <p>HTML provides different tags to group related items together. Below are examples of how each list type works.</p>
+
+    <!-- 1. Ordered List -->
+    <div class="box">
+        <h2>1. Ordered List (&lt;ol&gt;)</h2>
+        <p>An ordered list displays items in a specific numerical or alphabetical sequence.</p>
+        <ol>
+            <li>Turn on the computer.</li>
+            <li>Open your code editor.</li>
+            <li>Write your HTML code.</li>
+            <li>Save the file with a <strong>.html</strong> extension.</li>
+        </ol>
+    </div>
+
+    <!-- 2. Unordered List -->
+    <div class="box">
+        <h2>2. Unordered List (&lt;ul&gt;)</h2>
+        <p>An unordered list displays items using bullet points when the order does not matter.</p>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+    </div>
+
+    <!-- 3. Nested List (Same Type) -->
+    <div class="box">
+        <h2>3. Nested List (Unordered inside Unordered)</h2>
+        <p>A nested list is a list placed inside an <code>&lt;li&gt;</code> tag of another list to show sub-categories.</p>
+        <ul>
+            <li>Frontend Development
+                <ul>
+                    <li>Structure (HTML)</li>
+                    <li>Styling (CSS)</li>
+                </ul>
+            </li>
+            <li>Backend Development
+                <ul>
+                    <li>Server Logic (Node.js)</li>
+                    <li>Database (MySQL)</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 4. Ordered List inside an Unordered List -->
+    <div class="box">
+        <h2>4. Ordered List inside an Unordered List</h2>
+        <p>You can mix list types, such as placing numbered steps inside a bulleted category.</p>
+        <ul>
+            <li>Morning Routine
+                <ol>
+                    <li>Wake up at 7:00 AM</li>
+                    <li>Brush teeth</li>
+                    <li>Eat breakfast</li>
+                </ol>
+            </li>
+            <li>Evening Routine
+                <ol>
+                    <li>Go for a walk</li>
+                    <li>Have dinner</li>
+                    <li>Read a book</li>
+                </ol>
+            </li>
+        </ul>
+    </div>
+
+    <!-- 5. Description (Definition) List -->
+    <div class="box">
+        <h2>5. Description / Definition List (&lt;dl&gt;)</h2>
+        <p>A description list pairs terms (<code>&lt;dt&gt;</code>) with their definitions or descriptions (<code>&lt;dd&gt;</code>).</p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language, used to create the structure of web pages.</dd>
+
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets, used to style and layout web pages.</dd>
+
+            <dt>URL</dt>
+            <dd>Uniform Resource Locator, the web address used to access a resource online.</dd>
+        </dl>
+    </div>
+
+</body>
+</html>
