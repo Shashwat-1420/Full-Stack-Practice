@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1 - CSS Selectors & Basic Styling</title>
+    <style>
+        /* Exercise 2: Element selector for all <p> tags */
+        p {
+            color: #334155;
+        }
+
+        /* Exercise 3: ID selector for unique <div> */
+        #featured-box {
+            background-color: #f1f5f9;
+            border: 2px solid #0284c7;
+            padding: 16px;
+            margin: 16px 0;
+        }
+
+        /* Exercise 4: Class selectors for <li> items */
+        .item-core {
+            color: #0f766e;
+            font-weight: bold;
+        }
+
+        .item-advanced {
+            color: #7c3aed;
+            font-style: italic;
+        }
+
+        /* Exercise 5: Attribute selector for links containing "http" */
+        a[href*="http"] {
+            color: #dc2626;
+            text-decoration: underline;
+        }
+
+        /* Exercise 6: Pseudo-class (:hover) and pseudo-element (::first-letter) */
+        .demo-link:hover {
+            background-color: #fef08a;
+            padding: 2px 6px;
+        }
+
+        .dropcap::first-letter {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #1d4ed8;
+        }
+
+        /* Exercise 7: :nth-child(even) on <li> elements */
+        ul.striped-list li:nth-child(even) {
+            background-color: #e2e8f0;
+        }
+
+        /* Exercise 8: ::before pseudo-element on heading */
+        h2.decorated::before {
+            content: "[LAB] ";
+            color: #d97706;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Lab 1: Selectors Showcase</h1>
+    <h2 class="decorated">Selectors &amp; Pseudo-Elements</h2>
+
+    <p class="dropcap">Opening paragraph demonstrating ::first-letter alongside element styling.</p>
+    <p>Second standard paragraph styled via the p element selector.</p>
+
+    <div id="featured-box">
+        <h3>Unique ID Container</h3>
+        <p>Inside the #featured-box div.</p>
+    </div>
+
+    <ul class="striped-list">
+        <li class="item-core">Item 1 (Core)</li>
+        <li class="item-advanced">Item 2 (Advanced - Even)</li>
+        <li class="item-core">Item 3 (Core)</li>
+        <li class="item-advanced">Item 4 (Advanced - Even)</li>
+    </ul>
+
+    <p>
+        External link: <a class="demo-link" href="https://example.com">https://example.com</a> |
+        Relative link: <a class="demo-link" href="lab0.html">Lab 0 Page</a>
+    </p>
+</body>
+</html>

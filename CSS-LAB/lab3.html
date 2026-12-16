@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3 - Positioning & Float</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Exercise 4: Sticky / Fixed header */
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            background-color: #0f172a;
+            color: #ffffff;
+            padding: 14px 20px;
+            z-index: 100;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        /* Exercise 1: static vs relative */
+        .pos-box {
+            width: 180px;
+            padding: 12px;
+            margin: 10px 0;
+            border: 2px solid #475569;
+        }
+
+        .static-box {
+            position: static;
+            background-color: #f1f5f9;
+        }
+
+        .relative-box {
+            position: relative;
+            top: 12px;
+            left: 30px;
+            background-color: #fde68a;
+        }
+
+        /* Exercise 2: Float image left with clearfix */
+        .float-section {
+            margin-top: 32px;
+            overflow: auto; /* Clears float */
+        }
+
+        .float-img {
+            float: left;
+            width: 150px;
+            height: 100px;
+            margin: 0 16px 10px 0;
+            background-color: #93c5fd;
+        }
+
+        /* Exercise 3: Relative parent + absolute sidebar + fluid content */
+        .two-col-wrapper {
+            position: relative;
+            min-height: 200px;
+            margin-top: 24px;
+            border: 2px solid #cbd5e1;
+            background-color: #f8fafc;
+        }
+
+        .abs-sidebar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 200px;
+            height: 100%;
+            padding: 16px;
+            box-sizing: border-box;
+            background-color: #e0e7ff;
+        }
+
+        .fluid-content {
+            margin-left: 200px;
+            padding: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Exercise 4 -->
+    <header class="sticky-header">
+        <strong>Lab 3 Sticky Header</strong> — Stays visible while scrolling
+    </header>
+
+    <div class="container">
+        <!-- Exercise 1 -->
+        <h2>1. Static vs. Relative</h2>
+        <div class="pos-box static-box">Static Box (default flow)</div>
+        <div class="pos-box relative-box">Relative Box (top: 12px, left: 30px)</div>
+
+        <!-- Exercise 2 -->
+        <section class="float-section">
+            <h2>2. Floated Image</h2>
+            <img class="float-img" src="https://via.placeholder.com/150x100" alt="Floated preview">
+            <p>
+                This paragraph wraps around the left-floated image. Floating elements remain in the
+                normal document flow horizontally while allowing inline text to wrap beside them.
+            </p>
+        </section>
+
+        <!-- Exercise 3 -->
+        <section class="two-col-wrapper">
+            <aside class="abs-sidebar">
+                <h3>Sidebar</h3>
+                <p>Positioned absolutely inside relative parent.</p>
+            </aside>
+            <main class="fluid-content">
+                <h3>Fluid Content Area</h3>
+                <p>
+                    This main column adjusts fluidly to the remaining width beside the 200px sidebar.
+                </p>
+            </main>
+        </section>
+    </div>
+</body>
+</html>

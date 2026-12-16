@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6 Option C - Grid & Flexbox Gallery</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+
+        /* CSS Grid for overall photo gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .photo-card {
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #ffffff;
+        }
+
+        .photo-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Flexbox for caption and badge alignment */
+        .caption-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 12px;
+        }
+
+        .tag {
+            font-size: 0.75rem;
+            background: #e0f2fe;
+            color: #0369a1;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Photo Gallery</h1>
+    <div class="gallery-grid">
+        <figure class="photo-card">
+            <img src="https://via.placeholder.com/300x150" alt="Mountain view">
+            <figcaption class="caption-bar">
+                <span>Mountain Ridge</span>
+                <span class="tag">Nature</span>
+            </figcaption>
+        </figure>
+        <figure class="photo-card">
+            <img src="https://via.placeholder.com/300x150" alt="City skyline">
+            <figcaption class="caption-bar">
+                <span>Night Skyline</span>
+                <span class="tag">Urban</span>
+            </figcaption>
+        </figure>
+        <figure class="photo-card">
+            <img src="https://via.placeholder.com/300x150" alt="Workspace desk">
+            <figcaption class="caption-bar">
+                <span>Desk Setup</span>
+                <span class="tag">Workspace</span>
+            </figcaption>
+        </figure>
+    </div>
+</body>
+</html>

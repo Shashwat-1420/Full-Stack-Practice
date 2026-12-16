@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 5 - Transitions & Animations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 32px;
+        }
+
+        /* Exercise 1: Smooth 0.3s background-color transition on hover */
+        .transition-btn {
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .transition-btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        /* Exercise 2: Infinite rotation keyframe animation */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .spinner-box {
+            margin-top: 40px;
+            width: 80px;
+            height: 80px;
+            background-color: #10b981;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            animation: rotate 2s linear infinite;
+            animation-iteration-count: infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Exercise 1 -->
+    <h2>1. Hover Transition</h2>
+    <button class="transition-btn">Hover Over Me</button>
+
+    <!-- Exercise 2 -->
+    <h2>2. Infinite Keyframe Rotation</h2>
+    <div class="spinner-box">Spin</div>
+</body>
+</html>

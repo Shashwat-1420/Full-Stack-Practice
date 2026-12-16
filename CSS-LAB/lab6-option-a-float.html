@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 6 Option A - Float Blog Layout</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; font-family: Arial, sans-serif; }
+
+        header, nav, footer {
+            background: #1e293b;
+            color: #fff;
+            padding: 14px 20px;
+        }
+
+        nav { background: #334155; }
+        nav a { color: #fff; margin-right: 16px; text-decoration: none; }
+
+        .main-wrap {
+            overflow: hidden; /* Clears floated columns */
+            padding: 16px;
+        }
+
+        .content {
+            float: left;
+            width: 70%;
+            padding-right: 16px;
+        }
+
+        .sidebar {
+            float: left;
+            width: 30%;
+            background: #f1f5f9;
+            padding: 16px;
+        }
+
+        footer { clear: both; text-align: center; }
+    </style>
+</head>
+<body>
+    <header><h1>My Tech Blog</h1></header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Articles</a>
+        <a href="#">About</a>
+    </nav>
+    <div class="main-wrap">
+        <main class="content">
+            <h2>Latest Post</h2>
+            <p>Main article content area using CSS floats.</p>
+        </main>
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>Recent posts and categories.</p>
+        </aside>
+    </div>
+    <footer>&copy; 2026 My Tech Blog</footer>
+</body>
+</html>
