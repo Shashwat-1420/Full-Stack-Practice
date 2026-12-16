@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 2 - Box Model & Layout</title>
+    <style>
+        /* Exercises 1, 2, 3, 4: Three boxes with borders, spacing, inline-block, border-radius */
+        .box {
+            width: 180px;
+            padding: 16px;       /* Exercise 2: inner spacing */
+            margin: 10px;        /* Exercise 2: outer spacing */
+            display: inline-block; /* Exercise 3: side-by-side layout */
+            vertical-align: top;
+            border-radius: 12px; /* Exercise 4: rounded corners */
+        }
+
+        .box-1 {
+            border: 3px solid #e11d48;
+            background-color: #ffe4e6;
+        }
+
+        .box-2 {
+            border: 3px solid #16a34a;
+            background-color: #dcfce7;
+        }
+
+        .box-3 {
+            border: 3px solid #2563eb;
+            background-color: #dbeafe;
+        }
+
+        /* Exercise 3: Display comparison snippets */
+        .demo-block {
+            display: block;
+            background: #f3f4f6;
+            margin: 6px 0;
+        }
+
+        .demo-inline {
+            display: inline;
+            background: #fef3c7;
+        }
+
+        .demo-inline-block {
+            display: inline-block;
+            width: 140px;
+            padding: 6px;
+            background: #e0e7ff;
+        }
+
+        /* Exercise 5: content-box vs border-box */
+        .sizing-demo {
+            width: 200px;
+            padding: 20px;
+            border: 10px solid #111827;
+            background-color: #f9fafb;
+            margin-top: 12px;
+        }
+
+        .content-box-demo {
+            box-sizing: content-box; /* Total width = 200 + 40 + 20 = 260px */
+        }
+
+        .border-box-demo {
+            box-sizing: border-box;  /* Total width = 200px (includes padding + border) */
+        }
+    </style>
+</head>
+<body>
+    <h1>Lab 2: Box Model &amp; Display</h1>
+
+    <!-- Exercises 1-4 -->
+    <div class="box box-1">Box 1 (inline-block, rounded)</div>
+    <div class="box box-2">Box 2 (inline-block, rounded)</div>
+    <div class="box box-3">Box 3 (inline-block, rounded)</div>
+
+    <hr>
+
+    <!-- Exercise 3: Block vs Inline vs Inline-Block -->
+    <h2>Display Modes</h2>
+    <span class="demo-block">Block span (full width, new line)</span>
+    <span class="demo-inline">Inline span 1</span>
+    <span class="demo-inline">Inline span 2</span>
+    <div class="demo-inline-block">Inline-block with width &amp; padding</div>
+
+    <hr>
+
+    <!-- Exercise 5: box-sizing -->
+    <h2>box-sizing Comparison</h2>
+    <div class="sizing-demo content-box-demo">
+        <strong>content-box</strong><br>Width set to 200px; total width is 260px.
+    </div>
+    <div class="sizing-demo border-box-demo">
+        <strong>border-box</strong><br>Width set to 200px; total width stays 200px.
+    </div>
+</body>
+</html>
